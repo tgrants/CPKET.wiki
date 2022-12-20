@@ -4,6 +4,7 @@ Kuru noklusēto failu sistēmu izmanto Windows operētājsistēmas, kuras ir bā
 
 Pareizā atbilde: NTFS
 
+Avoti:
 https://web.archive.org/web/20221218085901/https://en.wikipedia.org/wiki/NTFS
 
 ## 4.2.11
@@ -12,7 +13,7 @@ Kura komanda izveido failu CMD vidē?
 
 Pareizā atbilde: COPY CON
 
-Avots:
+Avoti:
 * https://web.archive.org/web/20221217202239/https://www.computerhope.com/jargon/c/copycon.htm
 
 ## 5.1.6
@@ -21,5 +22,14 @@ Kādiem mērķiem tiek izmantots HTML tags \<BLOCKQUOTE>?
 
 Pareizā atbilde: citāts
 
-Avots:
+Avoti:
 * https://web.archive.org/web/20221218111334/https://www.w3schools.com/tags/tag_blockquote.asp
+
+## 7.2.11
+
+Kurai šūnas adresei izklājlapās ir norādīta absolūtā adresācija?
+
+Pareizā atbilde: $B$1
+
+Avoti:
+* https://web.archive.org/web/20221220213748/https://www.uzdevumi.lv/p/informatika/7-klase/excel-2010-10525/re-07134b36-7ecf-4079-9dc9-a56636d7f810
