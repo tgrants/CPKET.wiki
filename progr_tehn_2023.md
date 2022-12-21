@@ -14,7 +14,7 @@ Kuru noklusēto failu sistēmu izmanto Windows operētājsistēmas, kuras ir bā
 Pareizā atbilde: NTFS
 
 Avoti:
-https://web.archive.org/web/20221218085901/https://en.wikipedia.org/wiki/NTFS
+* https://web.archive.org/web/20221218085901/https://en.wikipedia.org/wiki/NTFS
 
 ## 4.2.11
 
@@ -33,6 +33,15 @@ Pareizā atbilde: citāts
 
 Avoti:
 * https://web.archive.org/web/20221218111334/https://www.w3schools.com/tags/tag_blockquote.asp
+
+## 5.1.28
+
+Kurš ir komentāra tags HTML dokumentā?
+
+Pareizā atbilde: <!-->
+
+Avoti:
+* https://web.archive.org/web/20221221201612/https://www.w3schools.com/html/html_comments.asp
 
 ## 7.2.11
 
