@@ -42,8 +42,19 @@ Kurš ir Windows komandu saskarnes interpretators?
 
 Pareizā atbilde: PowerShell
 
-### Avoti:
+#### Avoti:
 * Jautājums 4.1.9
+
+## 4.1.9
+
+Kurai operetājsistēmai komandu saskarnes interpretatoru sauc par PowerShell?
+
+Pareizā atbilde: Windows
+
+PowerShell pieejams arī macOS, Ubuntu, Debian, CentOS, Red Hat Enterprise Linux, openSUSE un Fedora
+
+Avoti:
+* https://web.archive.org/web/20221229215010/https://en.wikipedia.org/wiki/PowerShell
 
 ## 4.2.11
 
