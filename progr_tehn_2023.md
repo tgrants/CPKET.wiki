@@ -16,6 +16,17 @@ Pareizā atbilde: WFS
 Avoti:
 * https://web.archive.org/web/20221229213403/https://www.langmeier-software.com/en/seiten/news/die-vor-und-nachteile-der-verschiedenen-windows-dateisysteme
 
+## 4.1.5
+
+Kā iezīmēt vairākus failus, ja tie nav izvietoti secīgi (MS Windows)?
+
+Pareizā atbilde: izmantojot taustiņu CTRL
+
+Lai iezīmētu vairākus secīgus failus, jāizmanto SHIFT
+
+Avoti:
+* https://web.archive.org/web/20221229213818/https://www.lifewire.com/select-multiple-files-in-windows-5217221
+
 ## 4.1.6
 
 Kuru noklusēto failu sistēmu izmanto Windows operētājsistēmas, kuras ir bāzētas uz Windows NT versijas?
