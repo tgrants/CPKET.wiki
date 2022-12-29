@@ -7,6 +7,15 @@ Pareizā atbilde: 80
 Avoti:
 * https://web.archive.org/web/20221220214345/https://docs.oracle.com/en/storage/tape-storage/sl4000/slklg/default-port-numbers.html#GUID-8B442CCE-F94D-4DFB-9F44-996DE72B2558
 
+## 4.1.4
+
+Kuru no šīm failu sistēmām neatpazīst Windows?
+
+Pareizā atbilde: WFS
+
+Avoti:
+* https://web.archive.org/web/20221229213403/https://www.langmeier-software.com/en/seiten/news/die-vor-und-nachteile-der-verschiedenen-windows-dateisysteme
+
 ## 4.1.6
 
 Kuru noklusēto failu sistēmu izmanto Windows operētājsistēmas, kuras ir bāzētas uz Windows NT versijas?
