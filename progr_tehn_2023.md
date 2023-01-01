@@ -36,13 +36,27 @@ Pareizā atbilde: NTFS
 Avoti:
 * https://web.archive.org/web/20221218085901/https://en.wikipedia.org/wiki/NTFS
 
+## 4.1.7
+
+Kurš ir Windows grafiskais apvalks (čaula)?
+
+Pareizā atbilde: Windows Explorer
+
+Windows grafiskais apvalks ir Windows shell, kas neparādās pareizajās atbildēs.
+Windows explorer ir Windows komponente, kas spēj pārlūkot shell _namespace_.
+Windows explorer ir nosaukums programmai File explorer pirms Windows 8.
+
+Avoti:
+* https://web.archive.org/web/20230101214651/https://en.wikipedia.org/wiki/Windows_shell
+* https://web.archive.org/web/20230101215500/https://en.wikipedia.org/wiki/File_Explorer
+
 ## 4.1.8
 
 Kurš ir Windows komandu saskarnes interpretators?
 
 Pareizā atbilde: PowerShell
 
-#### Avoti:
+Avoti:
 * Jautājums 4.1.9
 
 ## 4.1.9
