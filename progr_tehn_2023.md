@@ -98,6 +98,16 @@ Pareizā atbilde: COPY CON
 Avoti:
 * https://web.archive.org/web/20221217202239/https://www.computerhope.com/jargon/c/copycon.htm
 
+## 4.4.17
+
+Kurš programmu veids nav utilītprogramma?
+
+Pareizā atbilde: apvalki (čaulas)
+
+Avoti:
+* https://web.archive.org/web/20230102150643/https://lv.wikipedia.org/wiki/Util%C4%ABtprogramma
+* https://web.archive.org/web/20230102150923/https://en.wikipedia.org/wiki/Utility_software
+
 ## 5.1.6
 
 Kādiem mērķiem tiek izmantots HTML tags \<BLOCKQUOTE>?
