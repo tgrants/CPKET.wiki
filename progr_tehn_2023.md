@@ -98,6 +98,15 @@ Pareizā atbilde: COPY CON
 Avoti:
 * https://web.archive.org/web/20221217202239/https://www.computerhope.com/jargon/c/copycon.htm
 
+## 4.4.11
+
+Datora darba beidzēšanu (ShutDown) dēvē par…
+
+Pareizā atbilde: datora izslēgšanu
+
+Avoti:
+* https://web.archive.org/web/20230102152748/https://profizgl.lu.lv/mod/book/view.php?id=20116&chapterid=5183
+
 ## 4.4.17
 
 Kurš programmu veids nav utilītprogramma?
