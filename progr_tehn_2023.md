@@ -70,6 +70,15 @@ PowerShell pieejams arī macOS, Ubuntu, Debian, CentOS, Red Hat Enterprise Linux
 Avoti:
 * https://web.archive.org/web/20221229215010/https://en.wikipedia.org/wiki/PowerShell
 
+## 4.1.19
+
+Ko dara Windows operētājsistēma, kad nepietiek RAM atmiņas apjoma?
+
+Pareizā atbilde: izmanto "pagefile" (swap)
+
+Avoti:
+* https://web.archive.org/web/20230102160402/https://en.wikipedia.org/wiki/Memory_paging#Microsoft_Windows
+
 ## 4.2.7
 
 Kuri ir izpildāmo failu paplašinājumi?
