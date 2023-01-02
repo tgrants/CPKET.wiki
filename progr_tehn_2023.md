@@ -70,6 +70,25 @@ PowerShell pieejams arī macOS, Ubuntu, Debian, CentOS, Red Hat Enterprise Linux
 Avoti:
 * https://web.archive.org/web/20221229215010/https://en.wikipedia.org/wiki/PowerShell
 
+## 4.2.7
+
+Kuri ir izpildāmo failu paplašinājumi?
+
+Pareizā atbilde: EXE, COM un RUN
+
+* bat - satur komandas, ko izpilda komandu saskarnes interpretators
+* com - DOS izpildāmie faili
+* dll - _dynamic-link library_
+* exe - Windows, DOS un OS/2 izpildāmie faili
+* run - Izpildāmie faili, kas tiek izmantoti programmu instalācijai Linux
+
+Avoti:
+* https://web.archive.org/web/20230102145323/https://en.wikipedia.org/wiki/Batch_file
+* https://web.archive.org/web/20230102145418/https://en.wikipedia.org/wiki/COM_file
+* https://web.archive.org/web/20230102145632/https://en.wikipedia.org/wiki/Dynamic-link_library
+* https://web.archive.org/web/20230102145734/https://en.wikipedia.org/wiki/.exe
+* https://web.archive.org/web/20230102145928/https://fileinfo.com/extension/run
+
 ## 4.2.11
 
 Kura komanda izveido failu CMD vidē?
