@@ -153,6 +153,15 @@ Pareizā atbilde: alert("Sveika pasaule!");
 Avoti:
 * https://web.archive.org/web/20230102161020/https://www.w3schools.com/jsref/met_win_alert.asp
 
+## 7.1.32
+
+Kāda ir taustiņu kombinācija, lai teksta redaktoros izveidotu jaunu lappusi?
+
+Pareizā atbilde: Ctrl+Enter
+
+Avoti:
+* https://web.archive.org/web/20230102161600/https://support.microsoft.com/en-us/topic/keyboard-shortcut-to-insert-a-page-break-in-word-096294eb-3d02-69f5-b38d-0241332e1748
+
 ## 7.2.11
 
 Kurai šūnas adresei izklājlapās ir norādīta absolūtā adresācija?
