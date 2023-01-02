@@ -144,6 +144,15 @@ Pareizā atbilde: <!-->
 Avoti:
 * https://web.archive.org/web/20221221201612/https://www.w3schools.com/html/html_comments.asp
 
+## 5.2.6
+
+Kā JavaScript trauksmes lodziņā (alert box) izvadīt “Sveika pasaule”?
+
+Pareizā atbilde: alert("Sveika pasaule!");
+
+Avoti:
+* https://web.archive.org/web/20230102161020/https://www.w3schools.com/jsref/met_win_alert.asp
+
 ## 7.2.11
 
 Kurai šūnas adresei izklājlapās ir norādīta absolūtā adresācija?
