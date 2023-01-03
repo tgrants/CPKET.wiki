@@ -163,6 +163,15 @@ Pareizā atbilde: <!-->
 Avoti:
 * https://web.archive.org/web/20221221201612/https://www.w3schools.com/html/html_comments.asp
 
+### 5.1.37
+
+Kādā kodējumā HTML fails saglabā vārdus ar garumzīmēm un mīkstinājuma zīmēm?
+
+Pareizā atbilde: UTF-8
+
+Avoti:
+* https://web.archive.org/web/20230103214007/https://en.wikipedia.org/wiki/UTF-8
+
 ### 5.2.6
 
 Kā JavaScript trauksmes lodziņā (alert box) izvadīt “Sveika pasaule”?
