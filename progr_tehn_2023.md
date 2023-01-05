@@ -143,6 +143,15 @@ Avoti:
 * https://web.archive.org/web/20230102150643/https://lv.wikipedia.org/wiki/Util%C4%ABtprogramma
 * https://web.archive.org/web/20230102150923/https://en.wikipedia.org/wiki/Utility_software
 
+### 4.4.20
+
+Kurai operetājsistēmai izmanto apvalku (čaulu) Launcher iOS?
+
+Pareizā atbilde: Android
+
+Avoti:
+* https://web.archive.org/web/20230105183049/https://iodroid.net/en/launcher-ios-16
+
 # WEB programmēšana
 
 ### 5.1.6
