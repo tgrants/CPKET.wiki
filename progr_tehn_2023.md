@@ -154,6 +154,15 @@ Avoti:
 
 # WEB programmēšana
 
+### 5.0.6
+
+Kāda ir CERT.LV misija?
+
+Pareizā atbilde: veicināt informācijas tehnoloģiju (IT) drošību Latvijā
+
+Avoti:
+* https://web.archive.org/web/20230105190746/https://cert.lv/lv/par-mums
+
 ### 5.1.6
 
 Kādiem mērķiem tiek izmantots HTML tags \<BLOCKQUOTE>?
