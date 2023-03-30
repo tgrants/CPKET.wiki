@@ -96,6 +96,15 @@ Pareizā atbilde: izmanto "pagefile" (swap)
 Avoti:
 * https://web.archive.org/web/20230102160402/https://en.wikipedia.org/wiki/Memory_paging#Microsoft_Windows
 
+### 4.2.1
+
+Ko dara komanda CD CMD vidē?
+
+Pareicā atbilde: maina darba direktoriju
+
+Avoti:
+* https://web.archive.org/web/20230330180054/https://www3.ntu.edu.sg/home/ehchua/programming/howto/CMD_Survival.html
+
 ### 4.2.7
 
 Kuri ir izpildāmo failu paplašinājumi?
@@ -114,15 +123,6 @@ Avoti:
 * https://web.archive.org/web/20230102145632/https://en.wikipedia.org/wiki/Dynamic-link_library
 * https://web.archive.org/web/20230102145734/https://en.wikipedia.org/wiki/.exe
 * https://web.archive.org/web/20230102145928/https://fileinfo.com/extension/run
-
-### 4.2.1
-
-Ko dara komanda CD CMD vidē?
-
-Pareicā atbilde: maina darba direktoriju
-
-Avoti:
-* https://web.archive.org/web/20230330180054/https://www3.ntu.edu.sg/home/ehchua/programming/howto/CMD_Survival.html
 
 ### 4.2.8
 
@@ -220,6 +220,15 @@ Avoti:
 # Programmēšanas tehnoloģijas
 
 # Lietojumprogrammatūra
+
+### 7.0.6
+
+Kurš biroja lietojumprogrammu rīks kopē formatējumu (noformējumu)?
+
+Pareizā atbilde: Format Painter
+
+Avoti:
+* https://web.archive.org/web/20230330184358/https://support.microsoft.com/en-us/office/video-copy-formatting-b8bd64c0-a698-4177-a890-5645d6c50aa9
 
 ### 7.1.32
 
