@@ -115,6 +115,15 @@ Avoti:
 * https://web.archive.org/web/20230102145734/https://en.wikipedia.org/wiki/.exe
 * https://web.archive.org/web/20230102145928/https://fileinfo.com/extension/run
 
+### 4.2.8
+
+Kura komanda ļauj apskatīt faila saturu CMD vidē?
+
+Pareizā atbilde: TYPE
+
+Avoti:
+* https://superuser.com/questions/256651/how-to-echo-contents-of-file-in-a-dos-windows-command-prompt
+
 ### 4.2.11
 
 Kura komanda izveido failu CMD vidē?
