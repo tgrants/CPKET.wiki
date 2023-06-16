@@ -22,6 +22,23 @@ Avoti:
 
 # Datubāzu tehnoloģijas
 
+### 3.1.69
+
+Dots tabulas izveides priekšraksts:
+```
+CREATE TABLE CLIENT (
+ID int UNIQUE,
+name varchar(50),
+surname varchar(50)
+);
+```
+Kas notiks, ja tiks pievienots šis pirmais ieraksts: `INSERT INTO CLIENT VALUES (null , 'Ivo', 'Liepa');`
+
+Pareizā atbilde: Ieraksts tiks veiksmīgi pievienots
+
+Avoti:
+* https://www.cockroachlabs.com/docs/stable/unique.html
+
 # Operētājsistēmas
 
 ### 4.1.4
